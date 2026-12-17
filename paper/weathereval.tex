@@ -1,0 +1,28 @@
+\section{Weather Evaluation}
+\label{sec:weathereval}
+
+For this section I looked at the daily high temperatures in Philadelphia
+for November 2026. I used the weather station at Philadelphia
+International Airport because it is the closest one to Rowan University.
+I got the data from the Past Weather page on weather.gov. Then I made an
+empirical CDF plot with Matplotlib and marked the 50th and 90th
+percentiles in Lucidchart.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=\linewidth]{figures/weather-cdf-annotated}
+  \caption{Empirical CDF of daily high temperatures in Philadelphia in
+    November 2026 with the 50th and 90th percentiles marked.}
+  \Description{A step plot that rises from 0 to 1 as the daily high goes
+    from 48 to 75 degrees Fahrenheit. The curve reaches 0.5 at 61 degrees
+    for the median and 0.9 at 70 degrees for the 90th percentile.}
+  \label{fig:weathercdf}
+\end{figure}
+
+Figure~\ref{fig:weathercdf} shows that the median high was
+61\textdegree{}F. This means half of the days in November were
+61\textdegree{}F or colder. The 90th percentile was 70\textdegree{}F.
+Only 3 of the 30 days were warmer than that and they all happened during
+a warm spell from November 3 to 5. The warmest day hit 75\textdegree{}F
+and the coldest days only reached 48\textdegree{}F. November was pretty
+mild overall but the highs still changed by 27 degrees over the month.
