@@ -1,7 +1,7 @@
 # Timmy Nguyen: researcher portfolio
 
 My researcher portfolio site for Computer Science Research I at Rowan University.
-It's a plain static site (HTML and CSS only) hosted on GitHub Pages.
+It's a plain static site (HTML and CSS only)
 
 - `index.html`: the front page (about me, selected work, skills, contact)
 - `article.html`: my opinion article
