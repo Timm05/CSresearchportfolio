@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Approximate Query Processing Is the Future for Big Data, Just Not for Banks | Timmy Nguyen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  ================================================================
+  THE OPINION ARTICLE: the biggest part of your grade
+  Grading from the PDF:
+    - "The article gives your opinion of a new or emerging technology,
+       and a stranger would finish it" = 60 points
+    - "Research papers carry the argument, and a reader can find every
+       paper you rely on" = 35 points
+  That's 95 of the 200 points. The PDF says the opinion has to be
+  YOURS. AI may only help with layout and CSS.
+  ================================================================
+-->
+
+<header class="topbar">
+  <div class="container">
+    <a class="brand" href="index.html">Timmy Nguyen</a>
+    <nav>
+      <a href="index.html#work">Work</a>
+      <a href="index.html#contact">Contact</a>
+      <a class="btn btn-primary" href="index.html">Home</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container narrow">
+
+    <div class="article-head">
+      <span class="eyebrow">Opinion</span>
+      <!--
+        ✏️ WRITE HERE: Your title
+        The PDF says "Open with what you think," so your title can state your
+        opinion. Change the text between <h1> and </h1>.
+        Also change the <title> at the very top of this file to match.
+      -->
+      <h1>Approximate Query Processing Is the Future for Big Data, Just Not for Banks</h1>
+      <p class="byline">By Timmy Nguyen</p>
+    </div>
+
+    <article class="prose">
+
+      <!--
+        ✏️ WRITE HERE: Your article (about 1,000 to 2,000 words)
+
+        WHAT THE PDF ASKS FOR
+        1. Topic: "a new or emerging technology that current computer science
+           research papers are actually about." Plain AQP is older (the wavelet
+           paper is from 2001). A newer angle is AQP over images, audio, and text
+           like ThalamusDB [3] from 2024. Pick what YOU find interesting.
+        2. Your opinion: "Back a result, doubt one, or argue that a technique
+           matters for a reason the papers treat lightly."
+        3. Start strong: "Open with what you think. Give them a reason to care."
+        4. Sound like a person: "Write sentences a person would say."
+        5. DON'T: no abstract, no "this paper is organized as follows," and no
+           related-work section that just summarizes papers one after another.
+        6. Citations: "Most substantive claims should point at a paper." Only
+           cite papers you actually read.
+
+        IDEAS FROM YOUR OWN PAPER (you already wrote these opinions)
+        - In your peer review you said no single AQP technique works for every
+          query [2]. Do you agree with that?
+        - You were not convinced AQP is really missing from products, because
+          the only evidence in [2] is a short list of exceptions
+          (SnappyData and Spark SQL).
+        - You said papers don't explain how regular users would understand or
+          trust an approximate answer and its error.
+        - Kraska [4] says interactive data science needs a new kind of AQP.
+
+        HOW TO WRITE IT
+        - Each paragraph goes inside <p> and </p>, for example:
+            <p>I think approximate answers are ...</p>
+        - To cite a paper, link to its number in the list below:
+            <a href="#ref2">[2]</a>
+        - You can add headings inside the article with <h2>Heading</h2>.
+        - Delete any paper from the list below that you don't cite.
+          The PDF says "A bibliography the prose never uses does not count."
+        - If you cite a new paper, add it to the list with the authors, title,
+          venue or year, and a link.
+      -->
+
+      <p>My opinion on approximate query processing (AQP) is that it&rsquo;s the future for datasets that are big, where we can risk taking less accuracy to get instant feedback. Companies that I recommend shouldn&rsquo;t use this technique are accounting and financial companies, as selective queries usually demand exact numbers <a href="#ref2">[2]</a>. Common use cases are data exploration, by quickly spotting trends and drilling down before running a slower exact query <a href="#ref4">[4]</a>, and A/B testing and root-cause analysis, by checking patterns across huge logs in real time. I believe the most common use case is massive datasets. Anyone working with giant datasets bigger than a terabyte should use AQP, since that&rsquo;s where exact scans are very slow or expensive.</p>
+
+      <p>As I said before, I believe this is an interesting topic to research, as many tech giants such as Google, Microsoft, Amazon, and especially Meta use roughly petabytes of data daily and store massive multi-exabyte amounts of data spread across the cloud. I believe this topic should be researched because these companies and massive datasets will never go away, and research can make analyzing data more efficient, even when it costs some accuracy. A good example of this is a bioinformatics project I analyzed this year, which contained around 6 GB of data, in a Linux and Git environment. It took quite some time to analyze because I was extracting data from a canine sample to find a certain virus that caused a certain disease. When analyzing data, I believe it also depends on the system you&rsquo;re using. If you&rsquo;re using a laptop without the best specs, you have to wait a while to get your answer. With a supercomputer, that time would most likely get cut in half or even less.</p>
+
+      <p>I know I said this topic should be researched because massive datasets will never go away and will gradually get bigger and bigger, but I think if companies had the funds, especially big tech companies like Meta, they would purchase and invest in a supercomputer to analyze their big datasets instead of using AQP. I believe this research can still be beneficial, since smaller companies and start-ups can use AQP for their datasets because they won&rsquo;t have the funds for a supercomputer. This is why I&rsquo;m conflicted about whether AQP is the future, and why everyone isn&rsquo;t using it yet. On paper it&rsquo;s really good, since this technique can minimize cost and sacrifice a little bit of accuracy for greater speed, but a supercomputer can analyze a dataset even faster and doesn&rsquo;t need to sacrifice accuracy at all.</p>
+
+      <p>As I said earlier, AQP won&rsquo;t work in finance or accounting, because for banking, accuracy should always be a higher priority than speed. A lot of things could go wrong if a bank got an answer that&rsquo;s 2% off. It could ruin the company, as banking systems rely on accuracy rather than speed when analyzing data.</p>
+
+      <p>In my bioinformatics project, the analysis took around 30 minutes to an hour to get a result from a 6 GB dataset. I was looking for a particular virus in the bacterial sample from the canine to see if that virus was the dominant one in that sample. I knew I had found it when the terminal listed each bacterium and virus and told me which ones were the most dominant. If someone had told me in 10 seconds that the virus was probably there, about 90% sure, that would have helped me, because I wouldn&rsquo;t have run the full analysis and wasted my time waiting for a result.</p>
+
+      <p>When researching how big tech analyzes data, I found that they actually use huge clusters of normal servers, not one or multiple supercomputers. This means Meta pays for utilities like electricity every time it scans a huge dataset. There are two sides to this: more hardware for storing and analyzing data, or AQP, or both. I believe it should be both, because big tech has different sectors, and depending on the result they&rsquo;re trying to get, using AQP to get fast results is one thing and using normal servers to get a more accurate result is another. Trusting an approximate answer depends on the company. Like I said earlier, banking cares more about accuracy than speed, and an example of where 2% doesn&rsquo;t matter is results from a YouTube query or other social media platforms. For example, let&rsquo;s say a video has 2 million views. I don&rsquo;t think anyone would notice if it was off by a few thousand, as long as it&rsquo;s approximately the total amount of views.</p>
+
+      <p>Chaudhuri et al. <a href="#ref2">[2]</a> say there&rsquo;s no single AQP method that works for every kind of query, which is why it&rsquo;s rare in real products. An example in the paper is that if you take a random sample, you can completely miss a small group, like a small ZIP code. This is why banks can&rsquo;t use AQP, and it&rsquo;s the main reason AQP isn&rsquo;t everywhere. Kraska <a href="#ref4">[4]</a> says people exploring data need fast answers, so data exploration needs AQP. This is very true, because I remember when analyzing datasets that took a long time, I would be on my phone waiting for a result and lose my train of thought in the process.</p>
+
+      <p>A question that I ask myself is: is AQP the future? I will say yes. It goes way back to the 90s and early 2000s <a href="#ref1">[1]</a>, when datasets weren&rsquo;t as big as they are now. More recently, Jo and Trummer <a href="#ref3">[3]</a> present ThalamusDB, a system that approximately answers SQL queries with natural-language conditions over images, audio, and text, letting users trade off accuracy, speed, and labeling effort. So the use cases of AQP are essential depending on the task and result you need. In 5 years, companies with huge datasets in the petabytes will use it, and companies such as banks won&rsquo;t, as it can harm and damage their business. In 5 years, I hope and believe that there will be a way to make AQP analyze datasets more accurately than it does right now. If AQP analyzes datasets with more accuracy, more companies will use this technique without question, as it can help with big datasets and small ones as well.</p>
+
+      <h2>Papers I cite</h2>
+      
+      <ol class="refs">
+        <li id="ref1" value="1">Kaushik Chakrabarti, Minos Garofalakis, Rajeev Rastogi, and Kyuseok Shim. 2001.
+          &ldquo;Approximate Query Processing Using Wavelets.&rdquo; <em>The VLDB Journal</em>
+          10, 2 (2001), 199&ndash;223.
+          <a href="https://doi.org/10.1007/s007780100049">https://doi.org/10.1007/s007780100049</a></li>
+        <li id="ref2" value="2">Surajit Chaudhuri, Bolin Ding, and Srikanth Kandula. 2017.
+          &ldquo;Approximate Query Processing: No Silver Bullet.&rdquo; In <em>Proceedings of the
+          2017 ACM International Conference on Management of Data</em>. ACM, New York, NY, USA,
+          511&ndash;519.
+          <a href="https://doi.org/10.1145/3035918.3056097">https://doi.org/10.1145/3035918.3056097</a></li>
+        <li id="ref3" value="3">Saehan Jo and Immanuel Trummer. 2024.
+          &ldquo;ThalamusDB: Approximate Query Processing on Multi-Modal Data.&rdquo;
+          <em>Proceedings of the ACM on Management of Data</em> 2, 3 (2024), 1&ndash;26.
+          <a href="https://doi.org/10.1145/3654989">https://doi.org/10.1145/3654989</a></li>
+        <li id="ref4" value="4">Tim Kraska. 2017.
+          &ldquo;Approximate Query Processing for Interactive Data Science.&rdquo; In
+          <em>Proceedings of the 2017 ACM International Conference on Management of Data</em>.
+          ACM, New York, NY, USA, 525.
+          <a href="https://doi.org/10.1145/3035918.3056099">https://doi.org/10.1145/3035918.3056099</a></li>
+      </ol>
+
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <a href="index.html">&larr; Back to the front page</a>
+    <a href="mailto:nguyentimmy90@gmail.com">nguyentimmy90@gmail.com</a>
+  </div>
+</footer>
+
+</body>
+</html>
